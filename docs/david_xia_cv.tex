@@ -2,7 +2,7 @@
 \usepackage[T1]{fontenc}
 \usepackage{mathpazo}
 \usepackage[margin=0.62in,footskip=0.24in]{geometry}
-\usepackage{enumitem,titlesec,tabularx,fancyhdr,xcolor}
+\usepackage{enumitem,titlesec,tabularx,fancyhdr,xcolor,needspace}
 \usepackage[colorlinks=true,urlcolor=blue!45!black,linkcolor=blue!45!black]{hyperref}
 \urlstyle{same}
 \pagestyle{fancy}\fancyhf{}
@@ -14,7 +14,7 @@
 \titleformat{\section}{\large\bfseries}{}{0pt}{}[\titlerule]
 \titlespacing*{\section}{0pt}{10pt}{5pt}
 \setlist[itemize]{leftmargin=13pt,itemsep=0pt,topsep=1pt,parsep=0pt,partopsep=0pt}
-\newcommand{\role}[3]{\par\addvspace{3pt}\begin{tabularx}{\textwidth}{@{}Xr@{}}\textbf{#1}&\small #2\end{tabularx}\par{\small #3}\par}
+\newcommand{\role}[3]{\par\addvspace{3pt}\Needspace{5\baselineskip}\begin{tabularx}{\textwidth}{@{}Xr@{}}\textbf{#1}&\small #2\end{tabularx}\par{\small #3}\par}
 \newcommand{\paper}[4]{\par\addvspace{7pt}\textbf{#1}\par #2\par\textit{#3} #4\par}
 \hypersetup{pdftitle={David Xia - Curriculum Vitae},pdfauthor={David Xia}}
 \begin{document}
@@ -30,28 +30,27 @@ Current interests include AI for science, agentic scientific design, multifideli
 \textbf{University of Illinois Urbana-Champaign}\hfill Aug 2023 - May 2027 (expected)\par
 B.S. in Computer Science; B.S. in Mathematics; B.S. in Statistics\par
 Champaign, Illinois $\cdot$ GPA 3.99 / 4.00
-\section{Publications \& Papers Under Review}
+\section{Publications}
 \paper{WingBench: Benchmarking How AI Agents Search for Better Designs}
 {Yiming Yang$^*$, \textbf{David Xia}$^*$, Jisen Li, Yuqing Jian, Yunjia Yang, Koray Aydin, Zhaoran Wang\par $^*$Equal contribution}
 {Under review at ICLR 2027.}
-{\href{https://arxiv.org/abs/2611.28418}{[arXiv]}}
+{\href{https://arxiv.org/abs/2611.28418}{[arXiv]} \href{https://davidxia3.github.io/wingbench/}{[Project]}}
+\paper{Joint Value Estimation under Linear Q$^{\pi}$ Realizability with Deterministic Dynamics}
+{\textbf{David Xia}, Ruizhong Qiu, Hanghang Tong}
+{In preparation for submission to ICML 2027.}
+{}
 \paper{RSK linear operators and the Vershik-Kerov-Logan-Shepp curve}
 {Duy Phan, \textbf{David Xia}\par Authors in alphabetical order, as is standard in mathematics}
 {Published in Electronic Journal of Combinatorics, 33(3), \#P3.17, 2026.}
 {\href{https://www.combinatorics.org/ojs/index.php/eljc/article/view/v33i3p17}{[Journal]} \href{https://arxiv.org/abs/2504.05510}{[arXiv]}}
-\paper{EveGuard: Defeating Vibration-based Side-Channel Eavesdropping with Audio Adversarial Perturbations}
-{Jung-Woo Chang, Ke Sun, \textbf{David Xia}, Xinyu Zhang, Farinaz Koushanfar}
-{Published at IEEE Symposium on Security and Privacy 2025.}
-{\href{https://ieeexplore.ieee.org/document/11023366/}{[IEEE]} \href{https://arxiv.org/abs/2411.10034}{[arXiv]}}
 \paper{Predictability in Major League Sports: Betting Odds versus Mathematical Models}
 {\textbf{David Xia}, AJ Hildebrand}
 {Accepted for publication in Mathematics and Sports, 2026.}
 {\href{https://doi.org/10.5149/ms.4631}{[DOI]} \href{https://davidxia3.github.io/docs/predictability_paper.pdf}{[PDF]}}
-\section{Workshop Papers \& Manuscripts}
-\paper{Frozen Policy Iteration for MDPs with Stochastic Transitions under Linear Q$^{\pi}$ Realizability}
-{\textbf{David Xia}, Ruizhong Qiu, Hanghang Tong}
-{Manuscript, 2026.}
-{\href{https://davidxia3.github.io/docs/stochastic_fpi.pdf}{[PDF]}}
+\paper{EveGuard: Defeating Vibration-based Side-Channel Eavesdropping with Audio Adversarial Perturbations}
+{Jung-Woo Chang, Ke Sun, \textbf{David Xia}, Xinyu Zhang, Farinaz Koushanfar}
+{Published at IEEE Symposium on Security and Privacy 2025.}
+{\href{https://ieeexplore.ieee.org/document/11023366/}{[IEEE]} \href{https://arxiv.org/abs/2411.10034}{[arXiv]}}
 \paper{Revitalizing Local Democracy: A Human-Centered Audit of LLMs in City Council Journalism}
 {\textbf{David Xia}, Chris Maury}
 {HEAL Workshop at CHI 2026.}
@@ -63,12 +62,11 @@ Champaign, Illinois $\cdot$ GPA 3.99 / 4.00
 \item Built the evaluation pipeline and agents with Reflexion-inspired reflection and RAFA-inspired multistep planning. Found that a general-purpose research agent can rival specialized optimizers, while added reasoning structure does not consistently improve search.
 \item Co-first author on the ICLR 2027 submission.
 \end{itemize}
-\newpage
 \role{\href{https://www.idea-isail.com/index.html}{iDEA-iSAIL Lab}}{Feb 2026 - present}{Advised by \href{http://tonghanghang.org/}{Prof. Hanghang Tong}}
 \begin{itemize}
 \item Studied sample-efficient exploration and function approximation in reinforcement learning, focusing on Markov decision processes with linearly representable policy values.
-\item Developed a \href{https://davidxia3.github.io/docs/stochastic_fpi.pdf}{manuscript} extending Frozen Policy Iteration to stochastic transitions under linear Q$^{\pi}$ realizability, with a sample-complexity guarantee under an additional coverage assumption.
-\item Currently investigating an algorithm for deterministic MDPs with improved sample-complexity guarantees, while extending the analysis to broader settings.
+\item Developed Joint Value Estimation, an algorithm for reinforcement learning with deterministic dynamics under linear Q$^{\pi}$ realizability, and proved $\widetilde{O}(dH\sqrt{T}+dH^2)$ regret. This \textbf{improves the leading term of Frozen Policy Iteration (ICLR 2026), $\widetilde{O}(dH^3\sqrt{T})$, by a factor of $H^2$} and is \textbf{within $\sqrt{d}$ of our lower bound}.
+\item First author of \emph{Joint Value Estimation under Linear Q$^{\pi}$ Realizability with Deterministic Dynamics}, in preparation for submission to ICML 2027.
 \end{itemize}
 \role{\href{https://iml.math.illinois.edu/}{Illinois Geometry Lab}}{Jan 2024 - May 2026}{Advised by Prof. AJ Hildebrand}
 \begin{itemize}
@@ -82,7 +80,7 @@ Champaign, Illinois $\cdot$ GPA 3.99 / 4.00
 \role{\href{https://www.cs.cmu.edu/~jbigham/}{Carnegie Mellon University, HCII}}{May 2025 - Feb 2026}{Advised by \href{https://www.cs.cmu.edu/~jbigham/}{Prof. Jeff Bigham}}
 \begin{itemize}
 \item Built an LLM pipeline for city council reporting, from transcript segmentation to headline generation and topic prioritization.
-\item Led crowdsourced evaluation of headline quality and topic prioritization. Presented the work at the HEAL workshop at CHI 2026.
+\item Led crowdsourced evaluation of headline quality and topic prioritization. Presented the work at the HEAL workshop at CHI 2026. \href{https://davidxia3.github.io/docs/heal_paper.pdf}{[Paper]}
 \end{itemize}
 \role{\href{https://xyzhang.ucsd.edu/index.html}{University of California San Diego}}{Jun 2023 - Dec 2024}{Advised by \href{https://xyzhang.ucsd.edu/index.html}{Prof. Xinyu Zhang}}
 \begin{itemize}

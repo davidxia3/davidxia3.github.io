@@ -79,7 +79,6 @@
 
         <section id="publications">
             <h2>Publications</h2>
-            <h3>Under Review</h3>
             <article class="publication media-row">
                 <div class="entry-content">
                 <h4>WingBench: Benchmarking How AI Agents Search for Better Designs</h4>
@@ -97,7 +96,11 @@
                     </button>
                 </div>
             </article>
-            <h3>Journal &amp; Conference Publications</h3>
+            <article class="publication">
+                <h4>Joint Value Estimation under Linear Q<sup>π</sup> Realizability with Deterministic Dynamics</h4>
+                <div class="authors"><strong>David Xia</strong>, <span class="name">Ruizhong Qiu</span>, <span class="name">Hanghang Tong</span></div>
+                <div class="venue">In preparation for submission to ICML 2027.</div>
+            </article>
             <article class="publication">
                 <h4>RSK linear operators and the Vershik–Kerov–Logan–Shepp curve</h4>
                 <div class="authors"><span class="name">Duy Phan</span>, <strong>David Xia</strong></div>
@@ -105,25 +108,19 @@
                 <div class="venue">Electronic Journal of Combinatorics, 33(3), #P3.17, 2026 <a href="https://www.combinatorics.org/ojs/index.php/eljc/article/view/v33i3p17" target="_blank" rel="noopener noreferrer">[Journal]</a> <a href="https://arxiv.org/abs/2504.05510" target="_blank" rel="noopener noreferrer">[arXiv]</a></div>
             </article>
             <article class="publication">
+                <h4>Predictability in Major League Sports: Betting Odds versus Mathematical Models</h4>
+                <div class="authors"><strong>David Xia</strong>, <span class="name">AJ Hildebrand</span></div>
+                <div class="venue">Accepted for publication in Mathematics and Sports, 2026. <a href="https://doi.org/10.5149/ms.4631" target="_blank" rel="noopener noreferrer">[DOI]</a> <a href="docs/predictability_paper.pdf" target="_blank" rel="noopener noreferrer">[PDF]</a></div>
+            </article>
+            <article class="publication">
                 <h4>EveGuard: Defeating Vibration-based Side-Channel Eavesdropping with Audio Adversarial Perturbations</h4>
                 <div class="authors"><span class="name">Jung-Woo Chang</span>, <span class="name">Ke Sun</span>, <strong>David Xia</strong>, <span class="name">Xinyu Zhang</span>, <span class="name">Farinaz Koushanfar</span></div>
                 <div class="venue">IEEE Symposium on Security and Privacy 2025 <a href="https://ieeexplore.ieee.org/document/11023366/" target="_blank" rel="noopener noreferrer">[IEEE]</a> <a href="https://arxiv.org/abs/2411.10034" target="_blank" rel="noopener noreferrer">[arXiv]</a></div>
             </article>
             <article class="publication">
-                <h4>Predictability in Major League Sports: Betting Odds versus Mathematical Models</h4>
-                <div class="authors"><strong>David Xia</strong>, <span class="name">AJ Hildebrand</span></div>
-                <div class="venue">Accepted for publication in Mathematics and Sports, 2026. <a href="https://doi.org/10.5149/ms.4631" target="_blank" rel="noopener noreferrer">[DOI]</a> <a href="docs/predictability_paper.pdf" target="_blank" rel="noopener noreferrer">[PDF]</a></div>
-            </article>
-            <h3>Workshop Papers &amp; Manuscripts</h3>
-            <article class="publication">
-                <h4>Frozen Policy Iteration for MDPs with Stochastic Transitions under Linear Q<sup>π</sup> Realizability</h4>
-                <div class="authors"><strong>David Xia</strong>, <span class="name">Ruizhong Qiu</span>, <span class="name">Hanghang Tong</span></div>
-                <div class="venue">Manuscript, 2026. <a href="docs/stochastic_fpi.pdf" target="_blank" rel="noopener noreferrer">[PDF]</a></div>
-            </article>
-            <article class="publication">
                 <h4>Revitalizing Local Democracy: A Human-Centered Audit of LLMs in City Council Journalism</h4>
                 <div class="authors"><strong>David Xia</strong>, <span class="name">Chris Maury</span></div>
-                <div class="venue">HEAL Workshop at CHI 2026 <a href="docs/heal_paper.pdf" target="_blank" rel="noopener noreferrer">[PDF]</a> <a href="https://heal-workshop.github.io/" target="_blank" rel="noopener noreferrer">[Workshop]</a></div>
+                <div class="venue">HEAL Workshop at CHI 2026 <a href="docs/heal_paper.pdf" target="_blank" rel="noopener noreferrer">[PDF]</a></div>
             </article>
         </section>
 
@@ -172,8 +169,8 @@
 <div class="cv-entry-sub">Advised by <a class="name" href="http://tonghanghang.org/" target="_blank" rel="noopener noreferrer">Prof. Hanghang Tong</a></div>
 <ul>
 <li>Studied sample-efficient exploration and function approximation in reinforcement learning, focusing on Markov decision processes with linearly representable policy values.</li>
-<li>Developed a <a href="docs/stochastic_fpi.pdf" target="_blank" rel="noopener noreferrer">manuscript</a> extending Frozen Policy Iteration to stochastic transitions under linear Q<sup>π</sup> realizability, with a sample-complexity guarantee under an additional coverage assumption.</li>
-<li>Currently investigating an algorithm for deterministic MDPs with improved sample-complexity guarantees, while extending the analysis to broader settings.</li>
+<li>Developed Joint Value Estimation, an algorithm for reinforcement learning with deterministic dynamics under linear Q<sup>π</sup> realizability, and proved Õ(dH√T + dH<sup>2</sup>) regret. This <strong>improves the leading term of Frozen Policy Iteration (ICLR 2026), Õ(dH<sup>3</sup>√T), by a factor of H<sup>2</sup></strong> and is <strong>within √d of our lower bound</strong>.</li>
+<li>First author of <em>Joint Value Estimation under Linear Q<sup>π</sup> Realizability with Deterministic Dynamics</em>, in preparation for submission to ICML 2027.</li>
 </ul>
 </div>
 </div>
@@ -211,7 +208,7 @@
 <div class="cv-entry-sub">Advised by <a class="name" href="https://www.cs.cmu.edu/~jbigham/" target="_blank" rel="noopener noreferrer">Prof. Jeff Bigham</a></div>
 <ul>
 <li>Built an LLM pipeline for city council reporting, from transcript segmentation to headline generation and topic prioritization.</li>
-<li>Led crowdsourced evaluation of headline quality and topic prioritization. Presented the work at the HEAL workshop at CHI 2026.</li>
+<li>Led crowdsourced evaluation of headline quality and topic prioritization. Presented the work at the HEAL workshop at CHI 2026. <a href="docs/heal_paper.pdf" target="_blank" rel="noopener noreferrer">[Paper]</a></li>
 </ul>
 </div>
 </div>
