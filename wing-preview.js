@@ -70,7 +70,7 @@
         context.font = '11px system-ui, -apple-system, Segoe UI, sans-serif';
     context.fillStyle = '#555';
     context.textBaseline = 'bottom';
-    context.fillText(`Design ${frame.q} / ${frames.length}`, 2, height - 4);
+    context.fillText(`Search step ${frame.q} / ${frames.length}`, 2, height - 4);
   }
 
   function blend(a, b, t) {
