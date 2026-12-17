@@ -35,6 +35,10 @@ ul { padding-left: 22px; }
 .news-list { list-style: none; padding: 0; margin: 0; }
 .news-item { display: grid; grid-template-columns: 78px 1fr; gap: 12px; margin-bottom: 8px; font-size: 15px; }
 .news-date { color: #555; white-space: nowrap; }
+.news-item.news-featured { margin: 4px -14px 14px; padding: 11px 14px; background: #f3f7fd; border: 1px solid #c8d8f1; border-radius: 6px; }
+.news-featured .news-date { color: #174ea6; font-weight: bold; }
+.news-new { display: inline-block; margin-right: 8px; padding: 0 7px; border-radius: 4px; background: #174ea6; color: #fff; font-size: 11px; font-weight: bold; line-height: 19px; letter-spacing: 0.06em; text-transform: uppercase; vertical-align: 1px; }
+.news-cta { font-weight: bold; white-space: nowrap; }
 .publication { margin-bottom: 20px; }
 /* Publication previews share a fixed right column, including future images. */
 .publication.media-row { display: grid; grid-template-columns: minmax(0, 1fr) 160px; grid-template-areas: "content media"; gap: 24px; align-items: start; }
